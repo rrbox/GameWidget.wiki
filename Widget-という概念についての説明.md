@@ -10,7 +10,7 @@ SKNode というのは、Swift の2Dゲームフレームワークである Spri
 
 ### Widget は View なのか?
 
-View ではありません。Widget も SKNode 同様に Model に相当すると考えています。以下のようなフローで使用することを想定しています。
+Widget は MVC や MVVM などで語られる View には含まれないと考えています。Widget も SKNode 同様に Model に相当すると考えています。これは、以下のようなフローで使用することを想定しているためです。
 
 ```txt
 Widget でレイアウトを作成 -----> SKNode に変換 -----> SKScene で描画 ------> SKView で表示
