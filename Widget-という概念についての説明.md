@@ -17,3 +17,5 @@ View ではありません。Widget も SKNode 同様に Model に相当する�
 ```txt
 Widget でレイアウトを作成 -----> SKNode に変換 -----> SKScene で描画 ------> SKView で表示
 ```
+
+ゲームのアーキテクチャとしてお馴染みの[ECS(あえて英語版)](https://en.wikipedia.org/wiki/Entity_component_system)パターンでは、Entity にUI管理の役割を与え、Widget を送信して表示してもらうような使い方がいいかもしれません。制作者自身の利用経験がまだ少ないのでもしかしたらもっといい使い方が登場するかもしれません。
