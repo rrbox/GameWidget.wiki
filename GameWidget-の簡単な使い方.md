@@ -6,8 +6,22 @@
 import SpriteKit
 
 class Scene: SKScene {
-    didMove(to view: SKView) {
+    override func didMove(to view: SKView) {
         // your implementation
     }
+}
+```
+
+### 2. ボタンのタップを受け取れるようにする
+
+```swift
+import GameWidget
+
+class Scene: SKScene, ButtonResponder {
+    override func didMove(to view: SKView) {
+        // your implementation
+    }
+
+    func touch
 }
 ```
