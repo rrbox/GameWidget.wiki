@@ -22,6 +22,12 @@ class Scene: SKScene, ButtonResponder {
         // your implementation
     }
 
-    func touch
+    func touchDownButton(notification: Notification) {
+        // your implementation
+    }
+
+    func touchUpButton(notification: Notification) {
+        // your implementation
+    }
 }
 ```
