@@ -21,6 +21,8 @@ Widget は MVC や MVVM などで語られる View には含まれないと考�
 ちなみに, 上記のフローを実際に行うコード(Playground 用)はこのようになります.
 
 ```swift
+// ! 実際に動くことを確認していません.
+
 import PlaygourndSupport
 import SpriteKit
 import GameWidget
