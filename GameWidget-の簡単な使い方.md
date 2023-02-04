@@ -24,6 +24,7 @@ class Scene: SKScene, ButtonResponder {
 
     func touchDownButton(notification: Notification) {
         // your implementation
+        print(self.getButtonEvent(notification)) // get button event
     }
 
     func touchUpButton(notification: Notification) {
