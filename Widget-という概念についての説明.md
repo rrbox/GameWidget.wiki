@@ -13,7 +13,52 @@ SKNode というのは、Swift の2Dゲームフレームワークである Spri
 Widget は MVC や MVVM などで語られる View には含まれないと考えています。Widget も SKNode 同様に Model に相当すると考えています。これは、以下のようなフローで使用することを想定しているためです。
 
 ```txt
-Widget でレイアウトを作成 -----> SKNode に変換 -----> SKScene で描画 ------> SKView で表示
+(1)Widget でレイアウトを作成 -----> (2)SKNode に変換 -----> (3)SKScene で描画 ------> (4)SKView で表示
 ```
 
 ゲームのアーキテクチャとしてお馴染みの[ECS(あえて英語版)](https://en.wikipedia.org/wiki/Entity_component_system)パターンを利用する場合、Entity にUI管理の役割を与え、Widget を送信して表示してもらうといった使い方が想定されます。しかし、制作者自身の利用経験がまだ少ないのでもしかしたらもっといい使い方が登場するかもしれません。
+
+ちなみに, 上記のフローを実際に行うコード(Playground 用)はこのようになります.
+
+```swift
+import PlaygourndSupport
+import SpriteKit
+import GameWidget
+
+(1), (2), (3) をこのシーンで行います.
+class Scene: SKScene {
+
+    override func didMove(to view: SKView) {
+        // (1) Widget でレイアウトを作成
+        let widget = Display()
+            .place {
+                Button("sample")
+                    .modifiable()
+                    .position(CGPoint(x: 100, y: 100))
+                Button("sample_2")
+                    .modifiable()
+                    .position(CGPoint(x: 90, y: 90))
+                Button("sample_3")
+                    .modifiable()
+                    .position(CGPoint(x: 80, y: 80))
+            }
+
+        // (2) SKNode に変換
+        let node = widget.node()
+
+        // (3) SKScene で描画
+        self.addChild(node)
+    }
+
+}
+
+// (4) SKView で表示
+let view = SKView(rect: CGRect(x: 0, y: 0, width: 1024, height: 640))
+
+let scene = Scene(size: view.bounds.size)
+scene.scaleMode = .aspectFit
+scene.anchorPoint = CGPoint(x: 0.5, y: 0.5)
+
+view.presentScene(scene)
+playgroundSupport.current.setLiveView(view)
+```
