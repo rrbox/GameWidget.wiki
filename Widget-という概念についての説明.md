@@ -25,7 +25,7 @@ import PlaygourndSupport
 import SpriteKit
 import GameWidget
 
-(1), (2), (3) をこのシーンで行います.
+// (1), (2), (3) をこのシーンで行います.
 class Scene: SKScene {
 
     override func didMove(to view: SKView) {
