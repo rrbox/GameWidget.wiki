@@ -30,7 +30,7 @@ class Scene: SKScene, ButtonResponder {
     }
 }
 ```
-### ボタンを作って Scene に配置する
+### 2. ボタンを作って Scene に配置する
 
 ```swift
 override func didMove(to view: SKView) {
@@ -38,7 +38,8 @@ override func didMove(to view: SKView) {
     let buttonNode = Button("Sample").node()
     self.addChild(buttonNode)
 }
+```
 
-### SKView に Scene を表示して動かす
+### 3. SKView に Scene を表示して動かす
 
 画面の中央にボタンができたら成功です!
