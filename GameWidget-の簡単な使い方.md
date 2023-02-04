@@ -33,6 +33,7 @@ class Scene: SKScene, ButtonResponder {
 ### 2. ボタンを作って Scene に配置する
 
 ```swift
+// Scene: SKScene
 override func didMove(to view: SKView) {
     // ....
     let buttonNode = Button("Sample").node()
