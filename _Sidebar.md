@@ -1,3 +1,5 @@
+[[HOME]]
+
 <details>
 <summary>GameWidget の使い方に関するページ</summary>
 
