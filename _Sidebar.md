@@ -5,3 +5,12 @@
 - **[[現在使用可能な Widget の一覧]]**
 
 </details>
+<details>
+
+<summary>GameWidget の概念</summary>
+
+- **[[Widget とは]]**
+
+
+</details>
+
