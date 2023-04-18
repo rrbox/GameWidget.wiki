@@ -1,3 +1,7 @@
-### **[[GameWidget のシンプルな例]]**
+<details>
+<summary>GameWidget の使い方に関するページ</summary>
 
-### **[[現在使用可能な Widget の一覧]]**
+- **[[GameWidget のシンプルな例]]**
+- **[[現在使用可能な Widget の一覧]]**
+
+</details>
