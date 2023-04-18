@@ -9,8 +9,7 @@
 
 <summary>GameWidget の概念</summary>
 
-- **[[Widget とは]]**
-
+- **[[Widget とはなにか?]]**
 
 </details>
 
