@@ -14,4 +14,12 @@
 - **[[Widget とはなにか?]]**
 
 </details>
+<details>
+
+<summary>OSS 活動について</summary>
+
+- **[[Goals]]**
+- **[[今後の方針]]**
+
+</details>
 
