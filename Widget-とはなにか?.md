@@ -14,7 +14,7 @@ Widget は MVC や MVVM などで語られる View には含まれないと考�
 (1)Widget でレイアウトを作成 -----> (2)SKNode に変換 -----> (3)SKScene で描画 ------> (4)SKView で表示
 ```
 
-ゲームのアーキテクチャとしてお馴染みの[ECS(あえて英語版)](https://en.wikipedia.org/wiki/Entity_component_system)パターンを利用する場合、(1)Entity にUI管理の役割をもつ Entity を定義し、(2) Widget をその Entity に送信して (3) System を介して表示するという使い方が想定されます。しかし、制作者自身の利用経験がまだ少ないのでもしかしたらもっといい使い方が登場するかもしれません。
+ゲームのアーキテクチャとしてお馴染みの[ECS(あえて英語版)](https://en.wikipedia.org/wiki/Entity_component_system)パターンを利用する場合、Entity にUI管理の役割をもつ Entity を定義し、Widget をその Entity に送信して表示するという使い方が想定されます。しかし、制作者自身の利用経験がまだ少ないのでもしかしたらもっといい使い方が登場するかもしれません。
 
 ちなみに, 上記のフローを実際に行うコード(Playground 用)はこのようになります.
 
